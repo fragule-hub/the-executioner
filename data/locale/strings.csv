@@ -1,0 +1,128 @@
+keys,zh_CN,en
+menu.title,刽子手,THE EXECUTIONER
+menu.subtitle,T H E   E X E C U T I O N E R,T H E   E X E C U T I O N E R
+menu.hint,按任意键开始游戏,Press any key to start
+menu.footer_mute,M 音效,M Sound
+menu.footer_muted,M 已静音,M Muted
+menu.footer_records,H 记录,H Records
+menu.footer_tutorial,T 教程,T Tutorial
+menu.footer_settings,Esc 设置,Esc Settings
+menu.footer_language,语言 · %s,Lang · %s
+menu.footer_credits,致谢,Credits
+pause.title,暂停,PAUSED
+pause.row_continue,继续,Resume
+pause.row_settings,设置,Settings
+pause.row_tutorial,教程,Tutorial
+pause.row_records,记录,Records
+pause.row_menu,返回主界面,Main Menu
+pause.footer,上下键 选择 · Enter 确认 · Esc 继续,↑↓ Select · Enter Confirm · Esc Resume
+settings.title,设置,SETTINGS
+settings.tab_audio,音频,Audio
+settings.tab_video,画面,Video
+settings.tab_experience,体验,Experience
+settings.item_master,总音量,Master Volume
+settings.item_music,音乐,Music
+settings.item_sfx,音效,Sound FX
+settings.item_muted,静音,Mute
+settings.item_fullscreen,全屏显示,Fullscreen
+settings.item_crt,CRT 特效,CRT Effect
+settings.item_crt_intensity,CRT 强度,CRT Strength
+settings.item_shake,震屏强度,Screen Shake
+settings.item_flash,闪屏强度,Screen Flash
+settings.item_auto_pause,失焦自动暂停,Auto-pause
+settings.item_language,语言,Language
+settings.item_cheat,作弊模式,Cheat Mode
+settings.reset,恢复默认设置,Reset to Defaults
+settings.on,开,On
+settings.off,关,Off
+settings.footer,W/S 选择 · A/D 调整 · Q/E 翻页 · Esc 返回,W/S Select · A/D Adjust · Q/E Tab · Esc Back
+settings.credits,致谢,Credits
+settings.cheat_hint,按 1 满怒 · 按 2 回满生命,1 Fill Rage · 2 Full HP
+locale.zh,中文,中文
+locale.en,English,English
+tutorial.prev,上一页,Prev
+tutorial.next,下一页,Next
+tutorial.footer,← → 翻页 · Enter 下一页 · Esc 返回,← → Page · Enter Next · Esc Back
+tutorial.p1.title,处刑场,The Execution Ground
+tutorial.p1.para1,你在左下角，是刽子手，右下角的是国王。|国王最喜欢的事就是观看处刑。,You stand at the lower left.|The King watches from the lower right.
+tutorial.p1.para2,为了便于观看，他要求每次处刑时|都要将犯人扔到空中，刽子手必须|在犯人落地之前斩杀这些犯人。,"He wants each prisoner thrown high,|and you must cut them down|before the body hits the floor."
+tutorial.p1.para3,拖动鼠标滑动，来斩杀这些犯人。,Drag the mouse to slash.
+tutorial.p2.title,名誉与出界,Honor and Bounds
+tutorial.p2.para1,犯人从窗口左、右、下侧离开视为出界，|犯人出界会使你名誉受损。,"Prisoners leaving by the left, right|or bottom are out of bounds, and|each one costs you honor."
+tutorial.p2.para2,你初始具有 3 点名誉，也可以理解为|这是你的生命；当名誉归零时，你会被|国王处死，换另一名刽子手上台。,You start with 3 honor — it is your|life. At zero the King hangs you and|another executioner takes your place.
+tutorial.p3.title,铠甲与血怒,Armor and Rage
+tutorial.p3.para1,有时被抛出的犯人会身着盔甲，|你必须对其进行多次斩击才能将其斩杀。,Some prisoners are thrown in armor.|You must cut them more than once.
+tutorial.p3.para2,不过，你每次斩杀时都会叠加怒气；|怒气满后会进入血怒状态，此时无论|对方身着什么盔甲，你都能直接斩杀。,"Every kill builds rage. When the bar|is full, rage lets you cut through any|armor in a single strike."
+tutorial.p4.title,贵族,The Noble
+tutorial.p4.para1,此外，国王兴致高涨时会将贵族也一起|抛到空中，你必须避开他们；,When the King is amused he throws nobles|into the air as well. Do not touch them.
+tutorial.p4.para2,意外斩杀贵族，会使你名誉受损。,Cutting a noble costs you honor.
+tutorial.p5.title,国王,The King
+tutorial.p5.para1,同时，国王在无聊时也会将自己抛到空中，|来近距离观看处刑。他身着王家祖传的|无敌盔甲，无论任何斩击都能无效。,The King sometimes throws himself up|for a closer look. His ancestral armor|turns aside every slash.
+tutorial.p5.para2,因为能在如此近的距离观看让国王很是高兴，|因此你在斩击时无需担心招惹他而避开他；|但斩击永远无敌的盔甲还是会让怒气轻微降低。,"He enjoys the view, so you need not|avoid him — but striking that armor|still drains your rage a little."
+tutorial.p5.closing,现在，作为刽子手上任吧，期待你能活得久点。,Now take up your axe. Live a while.
+tutorial.art_rage,血怒,RAGE
+tutorial.art_honor_loss,名誉-1,HONOR -1
+tutorial.art_rage_loss,怒气-1,RAGE -1
+records.title,处刑记录,EXECUTION RECORDS
+records.footer,Q / E 切换排序 · ↑↓ 浏览 · Esc 返回,Q / E Sort · ↑↓ Browse · Esc Back
+records.empty_title,还没有处刑记录,No executions yet
+records.empty_hint,完成一局后，得分会记录在这里。,Finish a run and your score lands here.
+records.summary,最高分 %s · 已处刑 %d 局,Best %s · %d executions
+records.row_stats,存活 %s · 连击 %d · 斩杀 %d,Surv %s · Combo %d · Kills %d
+records.sort_time,按时间,By Time
+records.sort_score,按分数,By Score
+records.badge_regicide,弑君,Regicide
+records.badge_hanging,处刑,Execution
+hanging.title,国王下令：吊死示众,HANGED BY THE KING
+hanging.sub,下一位刽子手已经就位…,The next executioner steps up…
+hanging.skip,点击跳过,Click to skip
+gameover.title,处刑结束,EXECUTION OVER
+gameover.sub,刽子手被国王吊死,The executioner is hanged
+gameover.score_label,最终得分,FINAL SCORE
+gameover.stats,最高连击 %d  ·  斩杀 %d  ·  存活 %s,Max Combo %d  ·  Kills %d  ·  Survived %s
+gameover.next,下一位刽子手已就位,The next executioner is ready
+ending.title,结局 · 弑君,ENDING
+ending.line1,王铠破碎，王冠滚落。,"The armor shatters, the crown rolls."
+ending.line2,一片哗然，混乱已至。,An uproar. Chaos has come.
+ending.line3,后事如何，不可而知。,"What comes next, no one can say."
+ending.score_label,最终得分,FINAL SCORE
+result.new_game,开始新游戏,New Game
+result.restart,重新开始,Restart
+result.back_to_menu,返回主界面,Main Menu
+hud.hp,命,HP
+hud.rage,血怒,RAGE
+hud.score,分数,SCORE
+hud.combo,连击 %s,COMBO %s
+hud.king_incoming,国王要亲自上场!,The King takes the field!
+hud.mute_on,M 已静音,M Muted
+hud.mute_off,M 音效,M Sound
+hud.hint_drag,按住鼠标拖动斩击,Hold and drag to slash
+arena.king_laugh,哈!,HA!
+feedback.combo,连击,Combo
+feedback.rage,怒气,Rage
+feedback.hp,HP,HP
+feedback.miss,MISS,MISS
+feedback.combo_break,连击中断,COMBO LOST
+feedback.rage_empty,怒气已空,NO RAGE
+feedback.king_slay,弑 君,REGICIDE
+feedback.king_slay_sub,王铠破碎,Armor Shattered
+feedback.rage_on,血 怒,RAGE
+feedback.tier_up,处刑加速!,FASTER!
+feedback.rage_end,血怒消退,RAGE ENDS
+unit.clang,铛!,CLANG!
+unit.crack,裂!,CRACK!
+unit.crash,崩!,SHATTER!
+unit.king_break,碎甲!,ARMOR BROKEN!
+credits.title,致谢,Credits
+credits.footer,Esc 返回,Esc Back
+credits.producer_label,制作人,Producer
+credits.producer_name,耀光,耀光
+credits.thanks_label,素材作者,Asset Credits
+credits.sec_art,美术,Art
+credits.art,ansimuz · Clockwork Raven · overboy|zLizard · Will Tice / unTied Games,ansimuz · Clockwork Raven · overboy|zLizard · Will Tice / unTied Games
+credits.sec_sfx,音效,SFX
+credits.sfx,Helton Yan · Chequered Ink,Helton Yan · Chequered Ink
+credits.sec_music,音乐,Music
+credits.music,François Gérin-Lajoie,François Gérin-Lajoie
+credits.sec_font,字体,Fonts
+credits.font,凤凰点阵体 · 缝合像素 · 粗柳坊新,凤凰点阵体 · 缝合像素 · 粗柳坊新
