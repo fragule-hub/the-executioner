@@ -75,7 +75,7 @@
 - **字体**
   - 凤凰点阵体（Vonwaon Bitmap Font）— Haoyu Qiu，CC0
   - 缝合像素（Fusion Pixel Font）— TakWolf，SIL OFL 1.1
-  - 粗柳坊新（CLFN 16 / 24）— DWNfonts，设计 ISAS / VileR，CC BY-SA 4.0
+  - 粗柳坊新（CLFN 16 / 24）— DWNfonts，设计 ISAS / VileR；许可见官方 `COPYING`（ISAS 风格，`assets/fonts/CLFN-COPYING.txt`）
 
 感谢以上作者无偿或有偿分享的优秀素材，也感谢 Godot Engine 与开源社区。
 
@@ -152,6 +152,6 @@ Now, take up your post as the executioner. Let's hope you live a long time.
 - **Fonts**
   - Vonwaon Bitmap Font (凤凰点阵体) — Haoyu Qiu, CC0
   - Fusion Pixel Font (缝合像素) — TakWolf, SIL OFL 1.1
-  - CLFN 16 / 24 (粗柳坊新) — DWNfonts, designed by ISAS / VileR, CC BY-SA 4.0
+  - CLFN 16 / 24 (粗柳坊新) — DWNfonts, designed by ISAS / VileR; license: official `COPYING` (ISAS-style, `assets/fonts/CLFN-COPYING.txt`)
 
 Thanks to the authors above for sharing their excellent assets, free of charge or for a fee, and thanks to Godot Engine and the open-source community.

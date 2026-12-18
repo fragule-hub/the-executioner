@@ -32,10 +32,11 @@
 | --- | --- | --- | --- | --- |
 | `assets/fonts/VonwaonBitmap-16px.ttf` | 凤凰点阵体 16（Vonwaon Bitmap Font） | Haoyu Qiu | CC0 1.0 | `assets/fonts/VonwaonBitmap-license.txt` |
 | `assets/fonts/fusion-pixel-12px-monospaced-zh_hans.ttf` | 缝合像素 12（Fusion Pixel Font） | TakWolf（https://github.com/TakWolf/fusion-pixel-font） | SIL Open Font License 1.1 | `assets/fonts/fusion-pixel-OFL.txt` |
-| `assets/fonts/c24xcn.ttf` | 粗柳坊新 24（CLFN 24x CN Regular） | DWNfonts；设计 ISAS / VileR（https://dwnfonts.cc） | CC BY-SA 4.0（内嵌于字体 name 表） | 见字体元数据 |
-| `assets/fonts/c16xcnb.ttf` | 粗柳坊新 16 Bold（CLFN 16x CN Bold） | DWNfonts；设计 ISAS / VileR（https://dwnfonts.cc） | CC BY-SA 4.0（内嵌于字体 name 表） | 见字体元数据 |
+| `assets/fonts/c24xcn.ttf` | 粗柳坊新 24（CLFN 24x CN Regular） | DWNfonts；设计 ISAS / VileR（https://dwnfonts.cc；https://github.com/DWNfonts/CLFN） | 官方 `COPYING`（ISAS 风格宽松许可，需保留版权与许可声明；字体 `name` 表另标 CC BY-SA 4.0） | `assets/fonts/CLFN-COPYING.txt` |
+| `assets/fonts/c16xcnb.ttf` | 粗柳坊新 16 Bold（CLFN 16x CN Bold） | DWNfonts；设计 ISAS / VileR（https://dwnfonts.cc；https://github.com/DWNfonts/CLFN） | 同上 | `assets/fonts/CLFN-COPYING.txt` |
 
 ## 备注
 
+- 粗柳坊新（CLFN）的官方仓库 [`DWNfonts/CLFN`](https://github.com/DWNfonts/CLFN) 以 `COPYING` 为许可原文（原样保存于 `assets/fonts/CLFN-COPYING.txt`）；字体二进制 `name` 表内另标有 CC BY-SA 4.0，两者口径不一致，本仓库以官方 `COPYING` 为准。
 - 若需再分发、修改或商用上述素材，请以作者 itch.io 发布页的现行条款为准；如需删除或替换某个素材，请同时遵守对应许可。
 - 本文件不改变任何第三方许可；如本文件表述与原作者发布页条款有出入，以原作者条款为准。
