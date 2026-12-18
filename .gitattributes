@@ -1,0 +1,2 @@
+# Keep third-party license text byte-identical to the upstream COPYING file.
+assets/fonts/CLFN-COPYING.txt -text
